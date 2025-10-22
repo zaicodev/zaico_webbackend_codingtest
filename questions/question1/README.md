@@ -171,6 +171,7 @@ erDiagram
 | カラム名 | 型 | NULL | 備考 |
 | --- | --- | --- | --- |
 |  id | bigint  | NOT NULL | プライマリキー  |
+| company_id | bigint | NOT NULL | アカウントID |
 | quantity | decimal | NOT NULL | 数量 |
 
 ## delivery
@@ -218,4 +219,3 @@ erDiagram
 | scheduled_date | date  | NULL | 入庫予定日 |
 | completed_date | date  | NULL | 入庫日 |
 | quantity | decimal | NOT NULL | 入庫数量 |
-
